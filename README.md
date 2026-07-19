@@ -1,55 +1,75 @@
 # Gordon Anderson — GAA Custom Electronics 🔬
 
-Welcome! I design and build scientific instrumentation, specialized embedded controllers, and custom hardware modules, with a primary focus on mass spectrometry and ion processing systems. 
+Welcome! I design and build high-performance scientific instrumentation, specialized embedded controllers, and custom hardware modules tailored for mass spectrometry, ion mobility separation, and ion processing applications. 
 
-This landing page serves as a structured directory to navigate my open-source frameworks, active modular firmware ecosystems, and host application utilities.
-
----
-
-## 🚀 Core Frameworks & Libraries
-The structural foundation shared across active embedded electronics engineering workflows.
-
-*   **[GAACE_Core](https://github.com/GordonAnderson/GAACE_Core)** — Reusable, architecture-agnostic C++ infrastructure libraries forming the backbone of firmware deployment across multiple platforms (SAMD, ESP32, Teensy, and STM32).
-*   **[GAACE PlatformIO Template](https://github.com/GordonAnderson/GAACE_Template)** — A standardized starter template for rapidly developing standalone hardware modules designed to hook into the core framework.
+This profile serves as a structured dashboard to navigate active production firmware, next-generation architectures, standalone instrument platforms, and core infrastructure libraries.
 
 ---
 
 ## ⚡ MIPS Modular Power Supply Ecosystem
-The Modular Intelligent Power Sources (MIPS) framework handles multi-channel instrumentation control.
+The Modular Intelligent Power Sources (MIPS) platform is a highly flexible, multi-channel instrumentation control architecture deployed globally across academic and industrial mass spectrometry research labs.
+
+### 🎛️ Active Production Firmware
+*   **[MIPS](https://github.com/GordonAnderson/MIPS)** — High-performance core firmware running the production MIPS instrument ecosystem on the Arduino Due (SAM3X8E ARM Cortex-M3 @ 84MHz), managed via PlatformIO.
+*   **[MIPS-Isolated-Controller](https://github.com/GordonAnderson/MIPS-Isolated-Controller)** — Firmware for a standalone or system-integrated module that provides up to 5kV of electrical isolation for all downstream connected MIPS modules.
+
+### 🧠 Smart Hardware Modules (Embedded Processors)
+While managed by the central MIPS controller, several auxiliary hardware modules within the MIPS ecosystem utilize localized on-board processors to handle high-speed tasks, real-time calculations, and complex internal signaling:
+
+*   **[FAIMSfb](https://github.com/GordonAnderson/FAIMSfb)** — Dedicated module firmware for managing High-Field Asymmetric Waveform Ion Mobility Spectrometry, utilizing flyback transformer technology to generate high-voltage RF waveforms.
+*   **[RFdriver](https://github.com/GordonAnderson/RFdriver)** — Enables a MIPS system to drive two high-Q RF heads. Up to four modules can be combined in a single chassis to support 8 high-Q RF heads simultaneously.
+*   **[ARB](https://github.com/GordonAnderson/ARB)** / **[ARB2](https://github.com/GordonAnderson/ARB2)** — Arbitrary Waveform Generator module firmware driving 8 separate output channels. Specialized variants feature dedicated TWave generation algorithms with advanced control profiles.
+*   **[DualElec](https://github.com/GordonAnderson/DualElec)** — Firmware targeting the dual-channel electrometer input module interfaces.
+*   **[IsolatedElectrometer](https://github.com/GordonAnderson/IsolatedElectrometer)** — Specialized floating electrometer module leveraging on-board DSP to significantly optimize signal-to-noise ratios.
+*   **[HVpowerSupplyInterface](https://github.com/GordonAnderson/HVpowerSupplyInterface)** — Interface module allowing MIPS to seamlessly command, adjust, and monitor output parameters across a wide range of external high-voltage modules.
+*   **[DCBswitch](https://github.com/GordonAnderson/DCBswitch)** — Integrates four $\pm250\text{V}$ programmable power supplies and two high-speed FET switches, enabling MIPS to generate sub-microsecond high-voltage pulses.
+*   **[LevelDet](https://github.com/GordonAnderson/LevelDet)** — High input impedance, high-voltage monitor designed to instantly notify the MIPS controller of threshold level changes for real-time reactive event handling.
+*   **[PowerCtrl](https://github.com/GordonAnderson/PowerCtrl)** — Power control utility for MIPS motherboard configurations, allowing users to script customized hardware power-on sequences.
+*   **[MIPSnet](https://github.com/GordonAnderson/MIPSnet)** — Firmware enabling wireless hardware modules to interface with MIPS, establishing wireless data transmission pipelines to the host software.
 
 ### 🔳 Next-Generation Architecture
-*   **[MIPS Rev 6.0 Firmware](https://github.com/GordonAnderson/MIPS_Rev6)** *(In Development)* — Ground-up architecture migration to the **STM32H743** (Cortex-M7 running at 440 MHz). Built entirely natively using **STM32Cube (HAL/LL)**, decoupling completely from the legacy Arduino framework for blazing fast execution timing.
+*   **[MIPS_Rev6](https://github.com/GordonAnderson/MIPS_Rev6)** *(In Development)* — Ground-up architecture migration to the **STM32H743** (Cortex-M7 running at 440 MHz). Built natively using **STM32Cube (HAL/LL)**, decoupling entirely from the legacy Arduino framework to unlock unparalleled processing overhead and ultra-precise hardware timing.
 
-### ⚗️ Active & Production Firmware
-*   **[MIPS Controller](https://github.com/GordonAnderson/MIPS)** — High-performance firmware running the standard MIPS instrument ecosystem on the Arduino Due (SAM3X8E ARM Cortex-M3 @ 84MHz), managed via PlatformIO. 
-*   **[TWave Reverser](https://github.com/GordonAnderson/TWave_Reverser)** — Firmware explicitly designed for the TWave Reverser module, adding natively configured support for SLIM (Structures for Lossless Ion Manipulation) platforms to control dynamic, directional ion routing.
-*   **[FETpulser](https://github.com/GordonAnderson/FETpulser)** — Specialized auxiliary firmware optimized for fine-tuned control over high-speed FET pulsing stages.
+---
+
+## 🔬 Standalone Instruments (Embedded Microcontrollers)
+Dedicated standalone scientific instruments engineered with integrated processors to drive localized control, waveform generation, and analytical workflows independently of a larger MIPS base chassis:
+
+*   **[SLIMrev](https://github.com/GordonAnderson/SLIMrev)** — Standalone module providing polarity/direction reversal for sets of TWave signals, supporting voltage levels up to $100\text{V}_{pp}$.
+*   **[FETpulser](https://github.com/GordonAnderson/FETpulser)** — Dual-output, high-speed FET pulser featuring a wireless configuration interface and user-programmable gate pulse generators.
+*   **[RFgenerator](https://github.com/GordonAnderson/RFgenerator)** — Control firmware for dedicated standalone RF generators, engineered to drive ion funnels, TWave modules, ion guides, and related ion optics.
+*   **[RFmega](https://github.com/GordonAnderson/RFmega)** — Specialized firmware for the RF Mega Generator, optimized to stable-drive highly capacitive and lossy experimental loads.
+*   **[RemoteElectrometer](https://github.com/GordonAnderson/RemoteElectrometer)** — Multi-stage electrometer featuring a floatable remote measurement head that safely transmits low-current telemetry back to a base module for host system processing.
+*   **[Astraea](https://github.com/GordonAnderson/Astraea)** — Next-generation waveform generation platform engineered explicitly for digital quadrupole and ion trap structures.
+*   **[QUADdriver250V](https://github.com/GordonAnderson/QUADdriver250V)** — Embedded driver firmware managing high-voltage, FET-based rod driver networks for the Astraea system, supporting pulse waveforms up to $\pm250\text{V}$.
+*   **[PulseValve](https://github.com/GordonAnderson/PulseValve)** — Fast-acting valve controller firmware optimized for gas pulsed valve timing injections within vacuum chambers.
+*   **[MFT](https://github.com/GordonAnderson/MFT)** — Multi-Function TWave standalone system, providing a full-featured framework for independent TWave generation.
+*   **[FAIMSrec](https://github.com/GordonAnderson/FAIMSrec)** — Dedicated standalone system optimized for generating precise rectangular FAIMS waveforms.
 
 ---
 
 ## 💻 Host Applications & Tooling
-Software interfaces designed to monitor, map, and interact with the physical instrumentation hardware.
+Desktop client interfaces and scripts designed to map, command, and monitor active instrument hardware across automated testing profiles.
 
-*   **[MIPS_QT6](https://github.com/GordonAnderson/MIPS_QT6)** — Main desktop host application for the MIPS system, built on the C++ Qt6 multi-threaded UI application framework.
-*   **[MIPS-Python-Host-app](https://github.com/GordonAnderson/MIPS-Python-Host-app)** — Next-gen alternative version of the host utility written entirely in Python, establishing long-range cross-platform accessibility.
+*   **[MIPS_QT6](https://github.com/GordonAnderson/MIPS_QT6)** — Flagship cross-platform desktop control framework built using C++ and multi-threaded Qt6 event environments.
+*   **[MIPS-Python-Host-app](https://github.com/GordonAnderson/MIPS-Python-Host-app)** — Python-centric variant of the MIPS host software, opening fast scriptable access and high-level cross-platform diagnostic integration.
+
+---
+
+## 🚀 Core Frameworks & Libraries
+The modular infrastructure layer underlying my firmware repositories, prioritizing portable and abstract code reuse.
+
+*   **[GAACE_Core](https://github.com/GordonAnderson/GAACE_Core)** — Reusable, architecture-agnostic C++ core libraries forming the foundation of firmwares across multiple hardware platforms (SAMD21, SAMD51, SAM3X8, ESP32, Teensy, and STM32).
+*   **[GAACE_Template](https://github.com/GordonAnderson/GAACE_Template)** — A standardized PlatformIO starter template used to rapidly bootstrap new modules communicating with the MIPS host over USB serial or optional TCP/IP protocols.
 
 ---
 
 ## 📡 Specialized Hardware Projects
-Custom designs mapping unique RF and radio utility hardware.
+Targeted software wrappers and interface controllers managing auxiliary radio and custom communication equipment.
 
-*   **[RemoteKeyer](https://github.com/GordonAnderson/RemoteKeyer)** — Complete physical system designs mapping out local and remote hardware integration layout.
-*   **[ICOM.py](https://github.com/GordonAnderson/ICOM.py)** — Lightweight Python-based transceiver interface utility for localized CAT passthrough and control.
+*   **[RemoteKeyer](https://github.com/GordonAnderson/RemoteKeyer)** — System layouts and firmware automating local/remote transmission keying parameters.
+*   **[ICOM.py](https://github.com/GordonAnderson/ICOM.py)** — Python-based CAT control utility handling passthrough instructions for external HF transceivers.
 
 ---
 
-## 🛠️ Tech Stack & Tooling
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | C++, C, Python, Assembly, SystemVerilog |
-| **Frameworks**| STM32Cube (HAL/LL), Qt6, PlatformIO, Arduino |
-| **Hardware Tools** | KiCad, Xilinx Vivado / Vitis, Logic Analyzers |
-| **CI/CD** | GitHub Actions (Cross-platform builds & code-signing) |
-
-📫 **Connect & Business Inquiries:** Find out more about custom hardware development at [GAAcustom.com](http://GAAcustom.com).
+📬 **Connect & Collaborative Engineering:** Explore custom configurations, design pipelines, and complete open-source instrumentation platforms at [GAAcustom.com](https://www.gaacustom.com).

@@ -11,7 +11,6 @@ The structural foundation shared across active embedded electronics engineering 
 
 *   **[GAACE_Core](https://github.com/GordonAnderson/GAACE_Core)** — Reusable, architecture-agnostic C++ infrastructure libraries forming the backbone of firmware deployment across multiple platforms (SAMD, ESP32, Teensy, and STM32).
 *   **[GAACE PlatformIO Template](https://github.com/GordonAnderson/GAACE_Template)** — A standardized starter template for rapidly developing standalone hardware modules designed to hook into the core framework.
-*   **[MIPS-Arduino](https://github.com/GordonAnderson/MIPS-Arduino)** — Legacy structural source libraries optimized for Arduino-centric environments.
 
 ---
 

@@ -28,7 +28,7 @@ While managed by the central MIPS controller, several auxiliary hardware modules
 *   **[MIPSnet](https://github.com/GordonAnderson/MIPSnet)** — Firmware enabling wireless hardware modules to interface with MIPS, establishing wireless data transmission pipelines to the host software.
 
 ### 🔳 Next-Generation Architecture
-*   **[MIPS_Rev6](https://github.com/GordonAnderson/MIPS_Rev6)** *(In Development)* — Ground-up architecture migration to the **STM32H743** (Cortex-M7 running at 440 MHz). Built natively using **STM32Cube (HAL/LL)**, decoupling entirely from the legacy Arduino framework to unlock unparalleled processing overhead and ultra-precise hardware timing.
+*   **[MIPS_STM](https://github.com/GordonAnderson/MIPS_STM)** *(In Development)* — Ground-up architecture migration to the **STM32H743** (Cortex-M7 running at 440 MHz). Built natively using **STM32Cube (HAL/LL)**, decoupling entirely from the legacy Arduino framework to unlock unparalleled processing overhead and ultra-precise hardware timing.
 
 ---
 

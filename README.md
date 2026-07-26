@@ -35,7 +35,7 @@ While managed by the central MIPS controller, several auxiliary hardware modules
 ## 🔬 Standalone Instruments (Embedded Microcontrollers)
 Dedicated standalone scientific instruments engineered with integrated processors to drive localized control, waveform generation, and analytical workflows independently of a larger MIPS base chassis:
 
-*   **[SLIMrev](https://github.com/GordonAnderson/SLIMrev)** — Standalone module providing polarity/direction reversal for sets of TWave signals, supporting voltage levels up to $100\text{V}_{pp}$.
+*   **[SLIMrev](https://github.com/GordonAnderson/SLIMrev)** *(Twave Reverser)* — Standalone module providing polarity/direction reversal for sets of TWave signals in any traveling-wave device, supporting voltage levels up to $100\text{V}_{pp}$. (Repository name retained; the product is now the Twave Reverser.)
 *   **[FETpulser](https://github.com/GordonAnderson/FETpulser)** — Dual-output, high-speed FET pulser featuring a wireless configuration interface and user-programmable gate pulse generators.
 *   **[RFgenerator](https://github.com/GordonAnderson/RFgenerator)** — Control firmware for dedicated standalone RF generators, engineered to drive ion funnels, TWave modules, ion guides, and related ion optics.
 *   **[RFmega](https://github.com/GordonAnderson/RFmega)** — Specialized firmware for the RF Mega Generator, optimized to stable-drive highly capacitive and lossy experimental loads.
@@ -69,6 +69,29 @@ Targeted software wrappers and interface controllers managing auxiliary radio an
 
 *   **[RemoteKeyer](https://github.com/GordonAnderson/RemoteKeyer)** — System layouts and firmware automating local/remote transmission keying parameters.
 *   **[ICOM.py](https://github.com/GordonAnderson/ICOM.py)** — Python-based CAT control utility handling passthrough instructions for external HF transceivers.
+
+---
+
+## 📄 Licensing
+
+I believe research instruments should outlive their documentation and their vendor. My firmware and host software have been public here since the beginning, and hardware designs are being published progressively. Each repository carries its own `LICENSE` file, which governs. **Unless a repository states otherwise,** the defaults for the instrumentation projects above are:
+
+| Asset type | License | SPDX identifier |
+|---|---|---|
+| Hardware design files (schematics, PCB, Gerbers, BOM) | CERN Open Hardware Licence v2 — Weakly Reciprocal | `CERN-OHL-W-2.0` |
+| Firmware (runs on GAACE hardware) | MIT License | `MIT` |
+| Host applications / portable software | GNU General Public License v3.0 or later | `GPL-3.0-or-later` |
+| Documentation and manuals | Creative Commons Attribution 4.0 | `CC-BY-4.0` |
+
+You may study, modify, manufacture, and distribute these designs — including commercially — subject to the terms of the applicable license. For hardware, that means publishing your modified **design files** under the same license if you distribute a product based on them; changes to the surrounding instrument do not have to be published.
+
+**Trademarks are not licensed.** "GAA Custom Electronics," "GAACE," "MIPS," and "Astraea" are marks of GAA Custom Electronics, LLC. You may accurately state that your work is based on one of these designs; you may not use these names or the GAACE logo to identify your own product or to imply endorsement.
+
+**A request, not a requirement:** if you're manufacturing these designs commercially, I'd appreciate hearing from you first.
+
+If a design you need isn't published yet, or your institution requires a specific license identifier for procurement, get in touch — I'd rather have that conversation than have you go without. More on the approach at [gaacustom.com/open-source.html](https://www.gaacustom.com/open-source.html).
+
+> **Note:** the amateur-radio projects (`RemoteKeyer`, `ICOM.py`) are personal work outside the GAACE product line; check each repository for its own terms.
 
 ---
 

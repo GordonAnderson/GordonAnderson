@@ -60,7 +60,7 @@ Desktop client interfaces and scripts designed to map, command, and monitor acti
 The modular infrastructure layer underlying my firmware repositories, prioritizing portable and abstract code reuse.
 
 *   **[GAACE_Core](https://github.com/GordonAnderson/GAACE_Core)** — Reusable, architecture-agnostic C++ core libraries forming the foundation of firmwares across multiple hardware platforms (SAMD21, SAMD51, SAM3X8, ESP32, Teensy, and STM32).
-*   **[GAACE_Template](https://github.com/GordonAnderson/GAACE_Template)** — A standardized PlatformIO starter template used to rapidly bootstrap new modules communicating with the MIPS host over USB serial or optional TCP/IP protocols.
+*   **[Template](https://github.com/GordonAnderson/Template)** — A standardized PlatformIO starter template used to rapidly bootstrap new modules communicating with the MIPS host over USB serial or optional TCP/IP protocols.
 
 ---
 
